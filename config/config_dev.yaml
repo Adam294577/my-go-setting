@@ -1,0 +1,39 @@
+Server:
+  Website:
+    Port: 8002
+  Logs:
+    FilePath: "storage/logs"
+    FileName: "access"
+  JwtKey: "I8uN5kGONwhHjDlqvNsExw=="
+  Security:
+    BcryptCost: 1
+DataBase:
+  Postgres:
+    Master:
+      HostName: "00.00.00.000"
+      UserName: "postgres"
+      Password: "password"
+      DbName: "project"
+      Port: 5432
+    Slave:
+      HostName: "00.00.00.000"
+      UserName: "postgres"
+      Password: "password"
+      DbName: "project"
+      Port: 5432
+Redis:
+  Host: "localhost"
+  Port: 6379
+  Password: ""
+  Db: 0
+  PoolSize: 20
+Oauth:
+  Line:
+    ChannelId: ""
+    ChannelSecret: ""
+    CallbackURL: ""
+GoogleStorage:
+  BaseURL: "https://storage.googleapis.com/project_dev/"
+  KeyFile: "config/project-google.json" # JSON keyfile 路徑（本機開發環境使用相對路徑）
+  CacheBucket: "project_dev_cache" # 生產環境 cache bucket
+  StoreBucket: "project_dev" # 生產環境 store bucket
